@@ -33,11 +33,5 @@
     <script src="js/jquery-3.6.4.js"></script>
     <!-- Bootstrap JS + Popper JS -->
     <script defer src="js/bootstrap.bundle.min.js"></script>
-    <button type="button" class="btn btn-primary" data-toggle="popover"
-	title=
-		"Сообщение" data-content=
-		"Ура, Bootstrap 5 работает">
-		Поднеси ко мне курсор
-	</button>
 </body>
 </html>
